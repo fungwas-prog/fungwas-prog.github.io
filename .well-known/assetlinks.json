@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.fungwasprog.hmmi",
+      "sha256_cert_fingerprints": [
+        "7E:C0:5D:D6:D8:7C:E8:C3:76:C3:C6:50:AE:64:48:EE:FF:30:FE:CA:4E:0B:BD:64:0B:32:14:0F:80:81:24:57"
+      ]
+    }
+  }
+]
